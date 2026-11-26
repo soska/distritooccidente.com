@@ -1,0 +1,61 @@
+---
+import CallToAction from '@/components/CallToAction.astro';
+import FeatureCard from '@/components/FeatureCard.astro';
+import Hero from '@/components/Hero.astro';
+import Prose from '@/components/Prose.astro';
+import Quote from '@/components/Quote.astro';
+import Section from '@/components/Section.astro';
+import { about } from '@/data/about';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const { mission, values, characteristics } = about;
+---
+
+<BaseLayout title={about.title} description={about.intro}>
+  <Hero title={about.title} subtitle={about.intro} />
+
+  {
+    about.sections.map((section, i) => (
+      <Section id={section.id} title={section.title} width="prose" tone={i % 2 === 0 ? 'white' : 'paper'}>
+        <Prose paragraphs={section.paragraphs} />
+      </Section>
+    ))
+  }
+
+  <Section id="mision" tone="dark" eyebrow={mission.title} width="prose">
+    <p class="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-balance sm:text-5xl">
+      {mission.statement}
+    </p>
+    <div class="mt-12">
+      <Quote {...mission.objective} />
+    </div>
+  </Section>
+
+  <Section id="valores" title={values.title}>
+    <p class="-mt-4 mb-12 max-w-2xl text-xl text-ink/75">{values.summary}</p>
+    <div class="grid gap-10 md:grid-cols-3">
+      {values.items.map((item) => <FeatureCard {...item} />)}
+    </div>
+  </Section>
+
+  <Section id="caracteristicas" title={characteristics.title} tone="paper">
+    <ol class="grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        characteristics.items.map((item, i) => (
+          <li class="flex items-baseline gap-4 border-t border-ink/15 pt-4">
+            <span class="text-sm font-bold tabular-nums text-brand" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <span class="text-lg font-bold">{item}</span>
+          </li>
+        ))
+      }
+    </ol>
+  </Section>
+
+  <CallToAction
+    title="Conoce lo que creemos"
+    text="Una fe wesleyana de santidad y los 16 Artículos de Fe, explicados con sencillez."
+    cta={{ label: 'Lo que creemos', href: '/lo-que-creemos/' }}
+  />
+</BaseLayout>

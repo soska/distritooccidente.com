@@ -1,0 +1,59 @@
+---
+import Container from '@/components/Container.astro';
+import Logo from '@/components/Logo.astro';
+import { navigation } from '@/data/navigation';
+
+const current = Astro.url.pathname.replace(/\/?$/, '/');
+const isActive = (href: string) => (href === '/' ? current === '/' : current.startsWith(href));
+---
+
+<header class="sticky top-0 z-40 bg-ink text-white">
+  <Container class="flex items-center justify-between py-4">
+    <Logo />
+
+    <nav aria-label="Principal" class="hidden md:block">
+      <ul class="flex items-center gap-7 text-sm font-medium">
+        {
+          navigation.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                aria-current={isActive(item.href) ? 'page' : undefined}
+                class="border-b-2 border-transparent py-1 text-white/70 transition hover:text-white aria-[current=page]:border-brand-light aria-[current=page]:text-white"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <!-- Menú móvil sin JavaScript -->
+    <details class="group md:hidden">
+      <summary
+        class="flex cursor-pointer list-none items-center gap-2 rounded px-2 py-1 text-sm font-semibold uppercase tracking-wide [&::-webkit-details-marker]:hidden"
+      >
+        <span class="group-open:hidden">Menú</span>
+        <span class="hidden group-open:inline">Cerrar</span>
+      </summary>
+      <nav aria-label="Principal móvil" class="absolute inset-x-0 top-full border-t border-white/10 bg-ink">
+        <ul class="flex flex-col px-5 py-3">
+          {
+            navigation.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  aria-current={isActive(item.href) ? 'page' : undefined}
+                  class="block py-3 text-lg font-semibold text-white/80 aria-[current=page]:text-brand-light"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </details>
+  </Container>
+</header>

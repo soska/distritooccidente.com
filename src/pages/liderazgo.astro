@@ -1,0 +1,30 @@
+---
+import Hero from '@/components/Hero.astro';
+import PersonCard from '@/components/PersonCard.astro';
+import Prose from '@/components/Prose.astro';
+import Section from '@/components/Section.astro';
+import { leadership } from '@/data/leadership';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const hasPeople = leadership.groups.length > 0;
+---
+
+<BaseLayout title={leadership.title} description={leadership.intro} noindex={!hasPeople}>
+  <Hero title={leadership.title} subtitle={leadership.intro} />
+
+  <Section title="Cómo nos organizamos" width="prose">
+    <Prose paragraphs={leadership.paragraphs} />
+  </Section>
+
+  {
+    leadership.groups.map((group, i) => (
+      <Section title={group.title} tone={i % 2 === 0 ? 'paper' : 'white'}>
+        <div class="grid gap-10 md:grid-cols-2">
+          {group.people.map((person) => (
+            <PersonCard person={person} />
+          ))}
+        </div>
+      </Section>
+    ))
+  }
+</BaseLayout>

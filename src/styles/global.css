@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+
+/*
+ * Tokens de diseño. Cambiar aquí la tipografía o el color de marca
+ * actualiza todo el sitio (bg-brand, text-brand, font-sans, etc.).
+ */
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #b45309;
+  --color-brand-light: #f59e0b;
+  --color-ink: #0c0a09;
+  --color-paper: #fafaf9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}

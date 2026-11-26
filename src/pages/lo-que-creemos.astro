@@ -1,0 +1,33 @@
+---
+import ArticleList from '@/components/ArticleList.astro';
+import CallToAction from '@/components/CallToAction.astro';
+import FeatureCard from '@/components/FeatureCard.astro';
+import Hero from '@/components/Hero.astro';
+import Section from '@/components/Section.astro';
+import { beliefs } from '@/data/beliefs';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const { overview, articles } = beliefs;
+---
+
+<BaseLayout title={beliefs.title} description={beliefs.intro}>
+  <Hero title={beliefs.title} subtitle={beliefs.intro} />
+
+  <Section title={overview.title}>
+    <p class="max-w-3xl text-xl leading-relaxed text-ink/85 text-pretty">{overview.lead}</p>
+    <div class="mt-14 grid gap-10 md:grid-cols-3">
+      {overview.points.map((point) => <FeatureCard {...point} />)}
+    </div>
+  </Section>
+
+  <Section id="articulos-de-fe" title={articles.title} tone="paper" width="prose">
+    <p class="-mt-4 mb-10 text-ink/70">{articles.note}</p>
+    <ArticleList items={articles.items} />
+  </Section>
+
+  <CallToAction
+    title="¿Tienes preguntas?"
+    text="Con gusto platicamos contigo sobre la fe y sobre la vida de la iglesia."
+    cta={{ label: 'Contáctanos', href: '/contacto/' }}
+  />
+</BaseLayout>

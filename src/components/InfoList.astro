@@ -1,0 +1,33 @@
+---
+interface Item {
+  label: string;
+  value: string;
+  href?: string;
+}
+
+interface Props {
+  /** Los elementos sin `value` se omiten */
+  items: Item[];
+}
+
+const items = Astro.props.items.filter((i) => i.value);
+---
+
+<dl class="divide-y divide-ink/10 border-y border-ink/10">
+  {
+    items.map((item) => (
+      <div class="grid gap-1 py-5 sm:grid-cols-[14rem_1fr] sm:gap-6">
+        <dt class="text-sm font-semibold uppercase tracking-wide text-ink/60">{item.label}</dt>
+        <dd class="text-lg">
+          {item.href ? (
+            <a href={item.href} rel="noopener" class="underline underline-offset-4 hover:text-brand">
+              {item.value}
+            </a>
+          ) : (
+            item.value
+          )}
+        </dd>
+      </div>
+    ))
+  }
+</dl>

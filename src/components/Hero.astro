@@ -1,0 +1,66 @@
+---
+import Button from '@/components/Button.astro';
+import Container from '@/components/Container.astro';
+
+interface Cta {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  eyebrow?: string;
+  title: string;
+  subtitle?: string;
+  primaryCta?: Cta;
+  secondaryCta?: Cta;
+  /** 'large' para Inicio; 'small' para páginas interiores */
+  size?: 'large' | 'small';
+}
+
+const { eyebrow, title, subtitle, primaryCta, secondaryCta, size = 'small' } = Astro.props;
+const large = size === 'large';
+---
+
+<section class="relative isolate overflow-hidden bg-ink text-white">
+  <!-- Fondo decorativo; sustituir por fotografía en la versión 1.0 -->
+  <div
+    aria-hidden="true"
+    class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,color-mix(in_oklab,var(--color-brand)_55%,transparent),transparent_60%),radial-gradient(ellipse_at_bottom_left,color-mix(in_oklab,var(--color-brand-light)_18%,transparent),transparent_55%)]"
+  >
+  </div>
+
+  <Container class:list={[large ? 'py-28 sm:py-40' : 'py-16 sm:py-24']}>
+    {eyebrow && <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/70 sm:text-sm">{eyebrow}</p>}
+    <h1
+      class:list={[
+        'mt-3 max-w-4xl font-extrabold uppercase leading-[0.95] tracking-tight text-balance',
+        large ? 'text-5xl sm:text-7xl lg:text-8xl' : 'text-4xl sm:text-6xl',
+      ]}
+    >
+      {title}
+    </h1>
+    {
+      subtitle && (
+        <p class:list={['mt-6 max-w-2xl text-white/80 text-pretty', large ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl']}>
+          {subtitle}
+        </p>
+      )
+    }
+    {
+      (primaryCta || secondaryCta) && (
+        <div class="mt-10 flex flex-wrap gap-4">
+          {primaryCta && (
+            <Button href={primaryCta.href} variant="solid">
+              {primaryCta.label}
+            </Button>
+          )}
+          {secondaryCta && (
+            <Button href={secondaryCta.href} variant="outline">
+              {secondaryCta.label}
+            </Button>
+          )}
+        </div>
+      )
+    }
+  </Container>
+</section>

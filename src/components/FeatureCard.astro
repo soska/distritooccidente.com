@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+  text: string;
+  /** Etiqueta pequeña sobre el título, p. ej. un número */
+  label?: string;
+}
+
+const { title, text, label } = Astro.props;
+---
+
+<div class="border-t-2 border-brand pt-6">
+  {label && <p class="text-sm font-bold tracking-widest text-brand">{label}</p>}
+  <h3 class="mt-1 text-xl font-extrabold tracking-tight">{title}</h3>
+  <p class="mt-3 leading-relaxed opacity-80">{text}</p>
+</div>

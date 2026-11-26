@@ -1,0 +1,28 @@
+---
+import Container from '@/components/Container.astro';
+
+interface Props {
+  id?: string;
+  title?: string;
+  /** Texto pequeño sobre el título */
+  eyebrow?: string;
+  tone?: 'white' | 'paper' | 'dark';
+  width?: 'wide' | 'prose';
+}
+
+const { id, title, eyebrow, tone = 'white', width = 'wide' } = Astro.props;
+
+const tones = {
+  white: 'bg-white text-ink',
+  paper: 'bg-paper text-ink',
+  dark: 'bg-ink text-white',
+};
+---
+
+<section id={id} class:list={['scroll-mt-20 py-16 sm:py-24', tones[tone]]}>
+  <Container width={width}>
+    {eyebrow && <p class="text-xs font-semibold uppercase tracking-[0.25em] text-brand">{eyebrow}</p>}
+    {title && <h2 class="mb-8 mt-2 text-3xl font-extrabold tracking-tight text-balance sm:text-4xl">{title}</h2>}
+    <slot />
+  </Container>
+</section>

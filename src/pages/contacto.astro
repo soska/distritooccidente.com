@@ -1,0 +1,54 @@
+---
+import Button from '@/components/Button.astro';
+import Hero from '@/components/Hero.astro';
+import InfoList from '@/components/InfoList.astro';
+import Section from '@/components/Section.astro';
+import { churches } from '@/data/churches';
+import { contact } from '@/data/contact';
+import { site } from '@/data/site';
+import { formatAddress } from '@/lib/format';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const address = formatAddress(site.address);
+
+// InfoList omite automáticamente los renglones sin valor.
+const items = [
+  { label: 'Nombre oficial', value: site.legalName || site.fullName },
+  { label: 'Número de registro', value: site.registration },
+  { label: 'Oficina distrital', value: address, href: site.address.mapUrl || undefined },
+  { label: 'Correo general', value: site.email, href: `mailto:${site.email}` },
+  ...site.otherEmails.map((e) => ({ label: e.label, value: e.email, href: `mailto:${e.email}` })),
+  { label: 'Teléfono / WhatsApp', value: site.phone },
+  { label: 'Horario de oficina', value: site.officeHours },
+  { label: 'Sitio web', value: site.url.replace('https://', ''), href: site.url },
+  { label: 'Facebook', value: site.social.facebook && 'Facebook', href: site.social.facebook },
+  { label: 'Instagram', value: site.social.instagram && 'Instagram', href: site.social.instagram },
+  { label: 'YouTube', value: site.social.youtube && 'YouTube', href: site.social.youtube },
+];
+---
+
+<BaseLayout title={contact.title} description={contact.intro}>
+  <Hero title={contact.title} subtitle={contact.intro} />
+
+  <Section title="Datos de contacto" width="prose">
+    <InfoList items={items} />
+    <div class="mt-10">
+      <Button href={`mailto:${site.email}`}>Escríbenos</Button>
+    </div>
+  </Section>
+
+  <Section title="Cultos" tone="paper" width="prose">
+    <p class="text-lg leading-relaxed text-ink/85">
+      {churches.length > 0 ? contact.servicesWithDirectory : contact.services}
+    </p>
+    {
+      churches.length > 0 && (
+        <div class="mt-8">
+          <Button href="/iglesias/" variant="dark">
+            Directorio de iglesias
+          </Button>
+        </div>
+      )
+    }
+  </Section>
+</BaseLayout>

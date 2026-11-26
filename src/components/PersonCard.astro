@@ -1,0 +1,48 @@
+---
+import type { Person } from '@/data/leadership';
+
+interface Props {
+  person: Person;
+}
+
+const { person } = Astro.props;
+const initials = person.name
+  .split(/\s+/)
+  .slice(0, 2)
+  .map((w) => w[0])
+  .join('');
+---
+
+<article class="flex gap-5">
+  {
+    person.photo ? (
+      <img
+        src={person.photo}
+        alt={`Fotografía de ${person.name}`}
+        width="96"
+        height="96"
+        loading="lazy"
+        class="size-24 shrink-0 rounded-full object-cover"
+      />
+    ) : (
+      <div
+        aria-hidden="true"
+        class="flex size-24 shrink-0 items-center justify-center rounded-full bg-ink text-2xl font-extrabold text-white"
+      >
+        {initials}
+      </div>
+    )
+  }
+  <div>
+    <h3 class="text-lg font-extrabold tracking-tight">{person.name}</h3>
+    <p class="text-sm font-semibold uppercase tracking-wide text-brand">{person.role}</p>
+    {person.bio && <p class="mt-2 text-ink/75">{person.bio}</p>}
+    {
+      person.email && (
+        <a href={`mailto:${person.email}`} class="mt-2 inline-block text-sm underline underline-offset-4">
+          {person.email}
+        </a>
+      )
+    }
+  </div>
+</article>

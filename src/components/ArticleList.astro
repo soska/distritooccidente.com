@@ -1,0 +1,32 @@
+---
+interface Article {
+  numeral: string;
+  title: string;
+  text: string;
+}
+
+interface Props {
+  items: Article[];
+}
+
+const { items } = Astro.props;
+---
+
+<ol class="divide-y divide-ink/10 border-y border-ink/10">
+  {
+    items.map((item) => (
+      <li class="grid gap-x-8 gap-y-2 py-8 sm:grid-cols-[4rem_1fr]">
+        <span class="text-2xl font-extrabold text-brand" aria-hidden="true">
+          {item.numeral}
+        </span>
+        <div>
+          <h3 class="text-xl font-extrabold tracking-tight">
+            <span class="sr-only">{item.numeral}. </span>
+            {item.title}
+          </h3>
+          <p class="mt-2 leading-relaxed text-ink/80">{item.text}</p>
+        </div>
+      </li>
+    ))
+  }
+</ol>

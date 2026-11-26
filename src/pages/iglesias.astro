@@ -1,0 +1,38 @@
+---
+import Button from '@/components/Button.astro';
+import ChurchCard from '@/components/ChurchCard.astro';
+import Hero from '@/components/Hero.astro';
+import Prose from '@/components/Prose.astro';
+import Section from '@/components/Section.astro';
+import { churches, churchesPage } from '@/data/churches';
+import { groupBy } from '@/lib/format';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const byCity = groupBy(churches, (c) => c.city);
+const hasChurches = churches.length > 0;
+---
+
+<BaseLayout title={churchesPage.title} description={churchesPage.intro} noindex={!hasChurches}>
+  <Hero title={churchesPage.title} subtitle={churchesPage.intro} />
+
+  {
+    hasChurches ? (
+      byCity.map(([city, list], i) => (
+        <Section title={city} tone={i % 2 === 0 ? 'white' : 'paper'}>
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {list.map((church) => (
+              <ChurchCard church={church} />
+            ))}
+          </div>
+        </Section>
+      ))
+    ) : (
+      <Section width="prose">
+        <Prose paragraphs={[churchesPage.emptyText]} />
+        <div class="mt-8">
+          <Button href="/contacto/">Contáctanos</Button>
+        </div>
+      </Section>
+    )
+  }
+</BaseLayout>

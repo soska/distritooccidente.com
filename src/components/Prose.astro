@@ -1,0 +1,12 @@
+---
+interface Props {
+  /** Si se pasa, renderiza un <p> por elemento; si no, usa el slot */
+  paragraphs?: string[];
+}
+
+const { paragraphs } = Astro.props;
+---
+
+<div class="space-y-5 text-lg leading-relaxed text-pretty opacity-90">
+  {paragraphs ? paragraphs.map((p) => <p>{p}</p>) : <slot />}
+</div>
