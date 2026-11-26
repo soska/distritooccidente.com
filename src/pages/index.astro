@@ -1,22 +1,31 @@
 ---
 import CallToAction from '@/components/CallToAction.astro';
+import Container from '@/components/Container.astro';
 import Hero from '@/components/Hero.astro';
 import LinkCard from '@/components/LinkCard.astro';
+import PhotoGrid from '@/components/PhotoGrid.astro';
 import Prose from '@/components/Prose.astro';
 import Quote from '@/components/Quote.astro';
 import Section from '@/components/Section.astro';
 import { about } from '@/data/about';
 import { contact } from '@/data/contact';
 import { home } from '@/data/home';
+import { homeGallery, photos } from '@/data/photos';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
-  <Hero size="large" {...home.hero} />
+  <Hero size="large" {...home.hero} photo={photos.oracionAltar} />
 
   <Section title={home.welcome.title} width="prose">
     <Prose paragraphs={home.welcome.paragraphs} />
   </Section>
+
+  <section class="pb-16 sm:pb-24">
+    <Container>
+      <PhotoGrid photos={homeGallery} />
+    </Container>
+  </section>
 
   <Section tone="paper">
     <div class="grid gap-6 md:grid-cols-3">

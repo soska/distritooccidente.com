@@ -1,6 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import Button from '@/components/Button.astro';
 import Container from '@/components/Container.astro';
+import type { Photo } from '@/data/photos';
 
 interface Cta {
   label: string;
@@ -15,14 +17,29 @@ interface Props {
   secondaryCta?: Cta;
   /** 'large' para Inicio; 'small' para páginas interiores */
   size?: 'large' | 'small';
+  /** Fotografía de fondo (opcional); sin ella se usa un degradado */
+  photo?: Photo;
 }
 
-const { eyebrow, title, subtitle, primaryCta, secondaryCta, size = 'small' } = Astro.props;
+const { eyebrow, title, subtitle, primaryCta, secondaryCta, size = 'small', photo } = Astro.props;
 const large = size === 'large';
 ---
 
 <section class="relative isolate overflow-hidden bg-ink text-white">
-  <!-- Fondo decorativo; sustituir por fotografía en la versión 1.0 -->
+  {
+    photo && (
+      <Image
+        src={photo.src}
+        alt=""
+        widths={[640, 1024, 1600, photo.src.width]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="absolute inset-0 -z-20 size-full object-cover"
+      />
+    )
+  }
+  {photo && <div aria-hidden="true" class="absolute inset-0 -z-10 bg-ink/70" />}
   <div
     aria-hidden="true"
     class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,color-mix(in_oklab,var(--color-brand)_55%,transparent),transparent_60%),radial-gradient(ellipse_at_bottom_left,color-mix(in_oklab,var(--color-brand-light)_18%,transparent),transparent_55%)]"

@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import type { Photo } from '@/data/photos';
+
+interface Props {
+  photos: Photo[];
+}
+
+const { photos } = Astro.props;
+---
+
+<ul class="grid gap-4 sm:grid-cols-3">
+  {
+    photos.map((photo) => (
+      <li class="overflow-hidden rounded-2xl">
+        <Image
+          src={photo.src}
+          alt={photo.alt}
+          width={800}
+          height={600}
+          fit="cover"
+          loading="lazy"
+          class="aspect-[4/3] w-full object-cover"
+        />
+      </li>
+    ))
+  }
+</ul>

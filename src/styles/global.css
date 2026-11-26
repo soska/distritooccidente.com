@@ -7,8 +7,9 @@
  */
 @theme {
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
-  --color-brand: #b45309;
-  --color-brand-light: #f59e0b;
+  /* Azul del logotipo IDN (versión oscura para texto, clara para acentos) */
+  --color-brand: #2b7a94;
+  --color-brand-light: #6fb8cf;
   --color-ink: #0c0a09;
   --color-paper: #fafaf9;
 }

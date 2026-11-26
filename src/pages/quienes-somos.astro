@@ -6,13 +6,14 @@ import Prose from '@/components/Prose.astro';
 import Quote from '@/components/Quote.astro';
 import Section from '@/components/Section.astro';
 import { about } from '@/data/about';
+import { photos } from '@/data/photos';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 
 const { mission, values, characteristics } = about;
 ---
 
 <BaseLayout title={about.title} description={about.intro}>
-  <Hero title={about.title} subtitle={about.intro} />
+  <Hero title={about.title} subtitle={about.intro} photo={photos.santuario} />
 
   {
     about.sections.map((section, i) => (
