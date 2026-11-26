@@ -1,5 +1,7 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter';
+@import '@fontsource-variable/playfair-display';
+@import '@fontsource-variable/playfair-display/wght-italic.css';
 
 /*
  * Tokens de diseño. Cambiar aquí la tipografía o el color de marca
@@ -7,6 +9,8 @@
  */
 @theme {
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  /* Serif de acento (font-serif): usar con moderación — subtítulos del hero y citas */
+  --font-serif: 'Playfair Display Variable', ui-serif, Georgia, serif;
   /* Azul del logotipo IDN (versión oscura para texto, clara para acentos) */
   --color-brand: #2b7a94;
   --color-brand-light: #6fb8cf;
