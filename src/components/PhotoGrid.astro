@@ -9,7 +9,7 @@ interface Props {
 const { photos } = Astro.props;
 ---
 
-<ul class="grid gap-4 sm:grid-cols-3">
+<ul class="grid grid-cols-2 gap-4 lg:grid-cols-3">
   {
     photos.map((photo) => (
       <li class="overflow-hidden rounded-2xl">
@@ -19,6 +19,7 @@ const { photos } = Astro.props;
           width={800}
           height={600}
           fit="cover"
+          position={photo.position}
           loading="lazy"
           class="aspect-[4/3] w-full object-cover"
         />

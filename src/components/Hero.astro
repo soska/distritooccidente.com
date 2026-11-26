@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import Button from '@/components/Button.astro';
 import Container from '@/components/Container.astro';
-import type { Photo } from '@/data/photos';
+import type { HeroVideo, Photo } from '@/data/photos';
 
 interface Cta {
   label: string;
@@ -19,19 +19,26 @@ interface Props {
   size?: 'large' | 'small';
   /** Fotografía de fondo (opcional); sin ella se usa un degradado */
   photo?: Photo;
+  /** Video de fondo (opcional); tiene prioridad sobre `photo` */
+  video?: HeroVideo;
 }
 
-const { eyebrow, title, subtitle, primaryCta, secondaryCta, size = 'small', photo } = Astro.props;
+const { eyebrow, title, subtitle, primaryCta, secondaryCta, size = 'small', photo, video } = Astro.props;
 const large = size === 'large';
+
+// Con video, su póster hace de imagen de fondo mientras carga (y lo sustituye
+// cuando el visitante prefiere movimiento reducido).
+const background = video?.poster ?? photo;
+const widths = background && [...[640, 1024, 1600].filter((w) => w < background.src.width), background.src.width];
 ---
 
 <section class="relative isolate overflow-hidden bg-ink text-white">
   {
-    photo && (
+    background && (
       <Image
-        src={photo.src}
+        src={background.src}
         alt=""
-        widths={[640, 1024, 1600, photo.src.width]}
+        widths={widths}
         sizes="100vw"
         loading="eager"
         fetchpriority="high"
@@ -39,7 +46,24 @@ const large = size === 'large';
       />
     )
   }
-  {photo && <div aria-hidden="true" class="absolute inset-0 -z-10 bg-ink/70" />}
+  {
+    video && (
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        aria-hidden="true"
+        tabindex="-1"
+        class="absolute inset-0 -z-20 size-full object-cover motion-reduce:hidden"
+      >
+        <source src={video.webm} type="video/webm" />
+        <source src={video.mp4} type="video/mp4" />
+      </video>
+    )
+  }
+  {background && <div aria-hidden="true" class="absolute inset-0 -z-10 bg-ink/70" />}
   <div
     aria-hidden="true"
     class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,color-mix(in_oklab,var(--color-brand)_55%,transparent),transparent_60%),radial-gradient(ellipse_at_bottom_left,color-mix(in_oklab,var(--color-brand-light)_18%,transparent),transparent_55%)]"

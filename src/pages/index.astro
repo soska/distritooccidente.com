@@ -10,12 +10,12 @@ import Section from '@/components/Section.astro';
 import { about } from '@/data/about';
 import { contact } from '@/data/contact';
 import { home } from '@/data/home';
-import { homeGallery, photos } from '@/data/photos';
+import { heroVideo, homeGallery } from '@/data/photos';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
-  <Hero size="large" {...home.hero} photo={photos.oracionAltar} />
+  <Hero size="large" {...home.hero} video={heroVideo} />
 
   <Section title={home.welcome.title} width="prose">
     <Prose paragraphs={home.welcome.paragraphs} />
