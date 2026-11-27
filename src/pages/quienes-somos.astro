@@ -33,7 +33,7 @@ const { mission, values, characteristics } = about;
   </Section>
 
   <Section id="valores" title={values.title}>
-    <p class="-mt-4 mb-12 max-w-2xl text-xl text-ink/75">{values.summary}</p>
+    <p class="-mt-4 mb-12 max-w-2xl text-xl text-ink/85">{values.summary}</p>
     <div class="grid gap-10 md:grid-cols-3">
       {values.items.map((item) => <FeatureCard {...item} />)}
     </div>
@@ -44,7 +44,7 @@ const { mission, values, characteristics } = about;
       {
         characteristics.items.map((item, i) => (
           <li class="flex items-baseline gap-4 border-t border-ink/15 pt-4">
-            <span class="text-sm font-bold tabular-nums text-brand" aria-hidden="true">
+            <span class="text-sm font-bold tabular-nums text-accent-text" aria-hidden="true">
               {String(i + 1).padStart(2, '0')}
             </span>
             <span class="text-lg font-bold">{item}</span>

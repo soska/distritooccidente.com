@@ -16,7 +16,7 @@ const { items } = Astro.props;
   {
     items.map((item) => (
       <li class="grid gap-x-8 gap-y-2 py-8 sm:grid-cols-[4rem_1fr]">
-        <span class="text-2xl font-extrabold text-brand" aria-hidden="true">
+        <span class="text-2xl font-extrabold text-accent-text" aria-hidden="true">
           {item.numeral}
         </span>
         <div>
@@ -24,7 +24,7 @@ const { items } = Astro.props;
             <span class="sr-only">{item.numeral}. </span>
             {item.title}
           </h3>
-          <p class="mt-2 leading-relaxed text-ink/80">{item.text}</p>
+          <p class="mt-2 leading-relaxed text-ink/90">{item.text}</p>
         </div>
       </li>
     ))

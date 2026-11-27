@@ -32,7 +32,7 @@ const background = video?.poster ?? photo;
 const widths = background && [...[640, 1024, 1600].filter((w) => w < background.src.width), background.src.width];
 ---
 
-<section class="relative isolate overflow-hidden bg-ink text-white">
+<section class="on-dark relative isolate overflow-hidden bg-deep text-white">
   {
     background && (
       <Image
@@ -63,7 +63,7 @@ const widths = background && [...[640, 1024, 1600].filter((w) => w < background.
       </video>
     )
   }
-  {background && <div aria-hidden="true" class="absolute inset-0 -z-10 bg-ink/70" />}
+  {background && <div aria-hidden="true" class="absolute inset-0 -z-10 bg-deep/70" />}
   <div
     aria-hidden="true"
     class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,color-mix(in_oklab,var(--color-brand)_55%,transparent),transparent_60%),radial-gradient(ellipse_at_bottom_left,color-mix(in_oklab,var(--color-brand-light)_18%,transparent),transparent_55%)]"

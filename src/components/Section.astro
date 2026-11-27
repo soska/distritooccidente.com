@@ -15,13 +15,13 @@ const { id, title, eyebrow, tone = 'white', width = 'wide' } = Astro.props;
 const tones = {
   white: 'bg-white text-ink',
   paper: 'bg-paper text-ink',
-  dark: 'bg-ink text-white',
+  dark: 'on-dark bg-deep text-white',
 };
 ---
 
 <section id={id} class:list={['scroll-mt-20 py-16 sm:py-24', tones[tone]]}>
   <Container width={width}>
-    {eyebrow && <p class="text-xs font-semibold uppercase tracking-[0.25em] text-brand">{eyebrow}</p>}
+    {eyebrow && <p class="text-xs font-semibold uppercase tracking-[0.25em] text-accent-text">{eyebrow}</p>}
     {title && <h2 class="mb-8 mt-2 text-3xl font-extrabold tracking-tight text-balance sm:text-4xl">{title}</h2>}
     <slot />
   </Container>

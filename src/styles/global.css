@@ -11,11 +11,35 @@
   --font-sans: 'Nunito Variable', ui-sans-serif, system-ui, sans-serif;
   /* Serif de acento (font-serif): usar con moderación — subtítulos del hero y citas */
   --font-serif: 'Playfair Display Variable', ui-serif, Georgia, serif;
-  /* Azul del logotipo IDN (versión oscura para texto, clara para acentos) */
-  --color-brand: #2b7a94;
-  --color-brand-light: #6fb8cf;
-  --color-ink: #0c0a09;
-  --color-paper: #fafaf9;
+  /*
+   * Colores del Manual de Marca de la Iglesia del Nazareno (págs. 10–11).
+   * No usar colores fuera de la paleta oficial.
+   */
+  --color-brand: #53819a; /* AZUL principal: fondos de acento, bordes */
+  --color-brand-light: #50b8d4; /* AZUL claro: acentos sobre fondo oscuro */
+  --color-brand-pale: #83d3eb; /* AZUL más claro: texto de acento sobre oscuro */
+  --color-deep: #214351; /* AZUL oscuro: encabezado, pie y secciones oscuras */
+  --color-ink: #414042; /* GRIS oscuro: texto */
+  --color-paper: #f1f2f2; /* GRIS #DEDFE0 aclarado: fondo de secciones alternas */
+}
+
+/*
+ * Acentos según el fondo: `text-accent-text` y `border-accent` cambian solos
+ * dentro de un contenedor con la clase `on-dark`, para mantener el contraste.
+ */
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+}
+
+:root {
+  --accent: var(--color-brand);
+  --accent-text: var(--color-deep);
+}
+
+.on-dark {
+  --accent: var(--color-brand-light);
+  --accent-text: var(--color-brand-pale);
 }
 
 @layer base {

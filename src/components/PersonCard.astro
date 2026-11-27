@@ -27,7 +27,7 @@ const initials = person.name
     ) : (
       <div
         aria-hidden="true"
-        class="flex size-24 shrink-0 items-center justify-center rounded-full bg-ink text-2xl font-extrabold text-white"
+        class="flex size-24 shrink-0 items-center justify-center rounded-full bg-deep text-2xl font-extrabold text-white"
       >
         {initials}
       </div>
@@ -35,8 +35,8 @@ const initials = person.name
   }
   <div>
     <h3 class="text-lg font-extrabold tracking-tight">{person.name}</h3>
-    <p class="text-sm font-semibold uppercase tracking-wide text-brand">{person.role}</p>
-    {person.bio && <p class="mt-2 text-ink/75">{person.bio}</p>}
+    <p class="text-sm font-semibold uppercase tracking-wide text-accent-text">{person.role}</p>
+    {person.bio && <p class="mt-2 text-ink/85">{person.bio}</p>}
     {
       person.email && (
         <a href={`mailto:${person.email}`} class="mt-2 inline-block text-sm underline underline-offset-4">

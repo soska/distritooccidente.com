@@ -7,7 +7,7 @@ const current = Astro.url.pathname.replace(/\/?$/, '/');
 const isActive = (href: string) => (href === '/' ? current === '/' : current.startsWith(href));
 ---
 
-<header class="sticky top-0 z-40 bg-ink text-white">
+<header class="on-dark sticky top-0 z-40 bg-deep text-white">
   <Container class="flex items-center justify-between py-4">
     <Logo />
 
@@ -37,7 +37,7 @@ const isActive = (href: string) => (href === '/' ? current === '/' : current.sta
         <span class="group-open:hidden">Menú</span>
         <span class="hidden group-open:inline">Cerrar</span>
       </summary>
-      <nav aria-label="Principal móvil" class="absolute inset-x-0 top-full border-t border-white/10 bg-ink">
+      <nav aria-label="Principal móvil" class="absolute inset-x-0 top-full border-t border-white/10 bg-deep">
         <ul class="flex flex-col px-5 py-3">
           {
             navigation.map((item) => (

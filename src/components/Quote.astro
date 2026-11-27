@@ -8,8 +8,8 @@ interface Props {
 const { label, quote, source } = Astro.props;
 ---
 
-<figure class="border-l-4 border-brand pl-6">
-  {label && <figcaption class="text-xs font-semibold uppercase tracking-[0.2em] text-brand">{label}</figcaption>}
+<figure class="border-l-4 border-accent pl-6">
+  {label && <figcaption class="text-xs font-semibold uppercase tracking-[0.2em] text-accent-text">{label}</figcaption>}
   <blockquote class="mt-3 font-serif text-2xl italic leading-snug text-pretty sm:text-3xl">«{quote}»</blockquote>
   {source && <p class="mt-3 text-sm opacity-60">— {source}</p>}
 </figure>
