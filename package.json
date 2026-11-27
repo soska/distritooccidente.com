@@ -7,6 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "og": "sh scripts/og/render.sh",
     "import:churches": "node scripts/import-churches.mjs"
   },
   "dependencies": {
