@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/inter';
+@import '@fontsource-variable/nunito';
 @import '@fontsource-variable/playfair-display';
 @import '@fontsource-variable/playfair-display/wght-italic.css';
 
@@ -8,7 +8,7 @@
  * actualiza todo el sitio (bg-brand, text-brand, font-sans, etc.).
  */
 @theme {
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Nunito Variable', ui-sans-serif, system-ui, sans-serif;
   /* Serif de acento (font-serif): usar con moderación — subtítulos del hero y citas */
   --font-serif: 'Playfair Display Variable', ui-serif, Georgia, serif;
   /* Azul del logotipo IDN (versión oscura para texto, clara para acentos) */

@@ -1,8 +1,19 @@
 ---
+import Lockup from '@/assets/brand/distrito-occidente.svg';
 import { site } from '@/data/site';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = 'h-9' } = Astro.props;
 ---
 
-<a href="/" class="group inline-flex flex-col leading-none" aria-label={`${site.fullName} — Inicio`}>
-  <span class="text-[0.65rem] font-semibold uppercase tracking-[0.2em] opacity-70">{site.denomination}</span>
-  <span class="mt-1 text-lg font-extrabold uppercase tracking-tight">{site.name}</span>
+<!--
+  Logotipo 5 de la Iglesia del Nazareno + "Distrito Occidente" (en Lato, según
+  la plantilla de nombres de iglesias del manual de marca). Hereda el color del
+  texto: debe usarse solo en gris (#4A4B4C) o blanco.
+-->
+<a href="/" class="inline-flex" aria-label={`${site.fullName} — Inicio`}>
+  <Lockup class:list={['w-auto', className]} aria-hidden="true" />
 </a>

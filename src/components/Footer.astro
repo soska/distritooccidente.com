@@ -1,5 +1,7 @@
 ---
+import Symbol from '@/assets/brand/simbolo.svg';
 import Container from '@/components/Container.astro';
+import Logo from '@/components/Logo.astro';
 import { navigation } from '@/data/navigation';
 import { site } from '@/data/site';
 import { formatAddress } from '@/lib/format';
@@ -16,9 +18,11 @@ const year = new Date().getFullYear();
 <footer class="bg-ink text-white">
   <Container class="grid gap-10 py-14 md:grid-cols-[2fr_1fr_1.5fr]">
     <div>
-      <p class="text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-white/60">{site.denomination}</p>
-      <p class="mt-1 text-xl font-extrabold uppercase tracking-tight">{site.name}</p>
-      <p class="mt-4 max-w-sm text-white/70">
+      <Symbol class="h-14 w-auto" role="img" aria-label="Símbolo de la Iglesia del Nazareno" />
+      <div class="mt-6">
+        <Logo class="h-8" />
+      </div>
+      <p class="mt-6 max-w-sm text-white/70">
         <span class="font-semibold text-white">Nuestra misión:</span>
         {site.mission}
       </p>
