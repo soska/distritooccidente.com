@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "import:churches": "node scripts/import-churches.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.0",

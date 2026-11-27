@@ -1,3 +1,5 @@
+import imported from './churches.json';
+
 export interface Church {
   /** Nombre, p. ej. 'Iglesia del Nazareno Central' */
   name: string;
@@ -27,6 +29,15 @@ export const churchesPage = {
 
 /**
  * Directorio de iglesias. Mientras esté vacío, la página no aparece en el menú.
- * Agrega un objeto por iglesia; se agrupan automáticamente por `city`.
+ * Se agrupan automáticamente por `city` (aquí, el estado).
+ *
+ * Los datos viven en churches.json y se generan desde la hoja del directorio con
+ * `npm run import:churches` (solo campos públicos; ver scripts/import-churches.mjs).
+ * Para agregar horarios, teléfono o redes de una iglesia, añade esos campos en
+ * `extras` por nombre; así no se pierden al volver a importar.
  */
-export const churches: Church[] = [];
+const extras: Record<string, Partial<Church>> = {
+  // 'Guadalajara, Primera': { schedule: ['Domingo 11:00 · Culto'], facebook: 'https://facebook.com/...' },
+};
+
+export const churches: Church[] = (imported as Church[]).map((c) => ({ ...c, ...extras[c.name] }));

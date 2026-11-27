@@ -3,9 +3,10 @@ import type { Person } from '@/data/leadership';
 
 interface Props {
   person: Person;
+  featured?: boolean;
 }
 
-const { person } = Astro.props;
+const { person, featured = false } = Astro.props;
 const initials = person.name
   .split(/\s+/)
   .slice(0, 2)
@@ -13,7 +14,31 @@ const initials = person.name
   .join('');
 ---
 
-<article class="flex gap-5">
+{
+  featured ? (
+    <article class="grid items-center gap-8 md:grid-cols-[minmax(0,22rem)_1fr] md:gap-12">
+      {person.portrait || person.photo ? (
+        <img
+          src={person.portrait ?? person.photo}
+          alt={`Fotografía de ${person.name}`}
+          width="800"
+          height="1000"
+          class="aspect-[4/5] w-full max-w-sm rounded-2xl object-cover shadow-sm ring-1 ring-ink/10"
+        />
+      ) : null}
+      <div>
+        <h3 class="text-3xl font-extrabold tracking-tight md:text-4xl">{person.name}</h3>
+        <p class="mt-2 text-sm font-semibold uppercase tracking-wide text-accent-text">{person.role}</p>
+        {person.bio && <p class="mt-5 max-w-prose text-lg text-ink/85">{person.bio}</p>}
+        {person.email && (
+          <a href={`mailto:${person.email}`} class="mt-4 inline-block underline underline-offset-4">
+            {person.email}
+          </a>
+        )}
+      </div>
+    </article>
+  ) : (
+    <article class="flex gap-5">
   {
     person.photo ? (
       <img
@@ -46,3 +71,5 @@ const initials = person.name
     }
   </div>
 </article>
+)
+}

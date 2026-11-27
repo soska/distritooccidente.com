@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Irapuato, «Bethel»",
+    "city": "Guanajuato",
+    "address": "Geranio #597, Col. Purisima del jardin, C.P. 36557, Irapuato, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Geranio%20%23597%2C%20Col.%20Purisima%20del%20jardin%2C%20C.P.%2036557%2C%20Irapuato%2C%20Guanajuato",
+    "pastor": "Francisco Barboza"
+  },
+  {
+    "name": "Irapuato, «Jesús es Señor»",
+    "city": "Guanajuato",
+    "address": "San Pedro #1960, Col. Miguel Hidalgo, C.P. 36550, Irapuato, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20San%20Pedro%20%231960%2C%20Col.%20Miguel%20Hidalgo%2C%20C.P.%2036550%2C%20Irapuato%2C%20Guanajuato",
+    "pastor": "Sarael Bartolon Escalante"
+  },
+  {
+    "name": "León, «Jesús es mi Roca» (Tercera)",
+    "city": "Guanajuato",
+    "address": "Linaje #602, Col. Real Providencia, C.P. 37234, León de los Aldama, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Linaje%20%23602%2C%20Col.%20Real%20Providencia%2C%20C.P.%2037234%2C%20Le%C3%B3n%20de%20los%20Aldama%2C%20Guanajuato",
+    "pastor": "Martin Flores Guzman"
+  },
+  {
+    "name": "León, «Maranatha» (Segunda)",
+    "city": "Guanajuato",
+    "address": "Av. Antonio de Silva # 318, Col. Las trojes, C.P. 37227, León de los Aldama, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Av.%20Antonio%20de%20Silva%20%23%20318%2C%20Col.%20Las%20trojes%2C%20C.P.%2037227%2C%20Le%C3%B3n%20de%20los%20Aldama%2C%20Guanajuato",
+    "pastor": "Aquilino Garcia Arteaga"
+  },
+  {
+    "name": "León, «Torre Fuerte» (Primera)",
+    "city": "Guanajuato",
+    "address": "Carapan #246, Col. La brisa, C.P. 37240, León de los Aldama, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Carapan%20%23246%2C%20Col.%20La%20brisa%2C%20C.P.%2037240%2C%20Le%C3%B3n%20de%20los%20Aldama%2C%20Guanajuato",
+    "pastor": "Leonardo Peralta Reyes"
+  },
+  {
+    "name": "León, Alpha (Cuarta)",
+    "city": "Guanajuato",
+    "address": "Blvd. Antonio Madrazo 6610 Altos, Col. Real de San Jose, C.P. 37125, León de los Aldama, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Blvd.%20Antonio%20Madrazo%206610%20Altos%2C%20Col.%20Real%20de%20San%20Jose%2C%20C.P.%2037125%2C%20Le%C3%B3n%20de%20los%20Aldama%2C%20Guanajuato",
+    "pastor": "Mario Mejia Ladron de Guevara"
+  },
+  {
+    "name": "Lomita de Aceves, «Príncipe de Paz»",
+    "city": "Guanajuato",
+    "address": "Domicilio Conocido, C.P. 36914, Lomita de Aceves, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Domicilio%20Conocido%2C%20C.P.%2036914%2C%20Lomita%20de%20Aceves%2C%20Guanajuato",
+    "pastor": "Martin Chavero"
+  },
+  {
+    "name": "Manantial de Vida",
+    "city": "Guanajuato",
+    "address": "HUANIMARO No. 24, C.P. 36910, Santa Ana Pacueco, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20HUANIMARO%20No.%2024%2C%20C.P.%2036910%2C%20Santa%20Ana%20Pacueco%2C%20Guanajuato",
+    "pastor": "Juan Garcia Ramirez"
+  },
+  {
+    "name": "Purísima del Rincón, «Bethel»",
+    "city": "Guanajuato",
+    "address": "Valle frio #402, Col. Barzon de las Ámericas, C.P. 36423, Purisima del rincón, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Valle%20frio%20%23402%2C%20Col.%20Barzon%20de%20las%20%C3%81mericas%2C%20C.P.%2036423%2C%20Purisima%20del%20rinc%C3%B3n%2C%20Guanajuato",
+    "pastor": "Victor Manuel Palomares"
+  },
+  {
+    "name": "Rancho Nuevo, «Emanuel»",
+    "city": "Guanajuato",
+    "address": "Avenida del Trabajo, Col. Rancho nuevo de la cruz, C.P. 36980, Abasolo, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Avenida%20del%20Trabajo%2C%20Col.%20Rancho%20nuevo%20de%20la%20cruz%2C%20C.P.%2036980%2C%20Abasolo%2C%20Guanajuato",
+    "pastor": "Juan Manuel Vega"
+  },
+  {
+    "name": "Shaddai, Misión",
+    "city": "Guanajuato",
+    "address": "Sostenes Rocha #526, Col. San Cayetano, C.P. 36530, Irapuato, Guanajuato",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Sostenes%20Rocha%20%23526%2C%20Col.%20San%20Cayetano%2C%20C.P.%2036530%2C%20Irapuato%2C%20Guanajuato",
+    "pastor": "Daniel Arciga Velasco"
+  },
+  {
+    "name": "Acatlán, «Casa de Dios» La resolana",
+    "city": "Jalisco",
+    "address": "Epifaio Santa Rosa #7, Col. La resolana, C.P. 45710, Acatlán de Juárez, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Epifaio%20Santa%20Rosa%20%237%2C%20Col.%20La%20resolana%2C%20C.P.%2045710%2C%20Acatl%C3%A1n%20de%20Ju%C3%A1rez%2C%20Jalisco",
+    "pastor": "Araceli Chavez"
+  },
+  {
+    "name": "Acatlán, Bellavista «Ríos de Agua Viva»",
+    "city": "Jalisco",
+    "address": "20 de Noviembre #6, C.P. 45720, Bellavista, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%2020%20de%20Noviembre%20%236%2C%20C.P.%2045720%2C%20Bellavista%2C%20Jalisco",
+    "pastor": "Saul Santarrosa Esparza"
+  },
+  {
+    "name": "Barra de Navidad, «La Victoriosa»",
+    "city": "Jalisco",
+    "address": "Roble #59, Col. Ejidal, C.P. 54770, Barra de Navidad, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Roble%20%2359%2C%20Col.%20Ejidal%2C%20C.P.%2054770%2C%20Barra%20de%20Navidad%2C%20Jalisco",
+    "pastor": "Salustiano Castro Castrejon"
+  },
+  {
+    "name": "Casa de restauración (Las pintas)",
+    "city": "Jalisco",
+    "address": "Eusebio Rosales #5, Col. Las pintas de arriba, El Salto, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Eusebio%20Rosales%20%235%2C%20Col.%20Las%20pintas%20de%20arriba%2C%20El%20Salto%2C%20Jalisco",
+    "pastor": "Saul Mosqueda Corona"
+  },
+  {
+    "name": "El Salto, «El Buen Pastor»",
+    "city": "Jalisco",
+    "address": "San Pablo #35, Col. Santa Rosa del Valle, C.P. 45690, Tlajomulco de Zuñiga, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20San%20Pablo%20%2335%2C%20Col.%20Santa%20Rosa%20del%20Valle%2C%20C.P.%2045690%2C%20Tlajomulco%20de%20Zu%C3%B1iga%2C%20Jalisco",
+    "pastor": "Hipolito Ulloa"
+  },
+  {
+    "name": "El Salto, «Emanuel» (Pintitas)",
+    "city": "Jalisco",
+    "address": "Priv. 1° mayo #35, Col. Las pintitas, C.P. 45693, El Salto, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Priv.%201%C2%B0%20mayo%20%2335%2C%20Col.%20Las%20pintitas%2C%20C.P.%2045693%2C%20El%20Salto%2C%20Jalisco",
+    "pastor": "Renne Betancourt Fuentes"
+  },
+  {
+    "name": "Filadelfia",
+    "city": "Jalisco",
+    "address": "Lázaro Cárdenas #4307-A, Col. Jauja, C.P. 45428, Tonalá, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20L%C3%A1zaro%20C%C3%A1rdenas%20%234307-A%2C%20Col.%20Jauja%2C%20C.P.%2045428%2C%20Tonal%C3%A1%2C%20Jalisco",
+    "pastor": "Rodolfo Martinez Hernandez"
+  },
+  {
+    "name": "Guadalajara, «Betania» (Tercera)",
+    "city": "Jalisco",
+    "address": "Mariano Barcenas #1525, Col. Observatorio, C.P. 44266, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Mariano%20Barcenas%20%231525%2C%20Col.%20Observatorio%2C%20C.P.%2044266%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Mario Alberto Aguilar Mendoza"
+  },
+  {
+    "name": "Guadalajara, «Ebenezer» (Quinta)",
+    "city": "Jalisco",
+    "address": "Rio Tajo #2403, Col. Atlas, C.P. 44870, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Rio%20Tajo%20%232403%2C%20Col.%20Atlas%2C%20C.P.%2044870%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Jose de Jesus Hernandez Luna"
+  },
+  {
+    "name": "Guadalajara, «El Buen Samaritano»",
+    "city": "Jalisco",
+    "address": "Provincia #1177, Col. Ayuntamiento, C.P. 44620, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Provincia%20%231177%2C%20Col.%20Ayuntamiento%2C%20C.P.%2044620%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Jorge Cordova Valencia"
+  },
+  {
+    "name": "Guadalajara, «Jireh»",
+    "city": "Jalisco",
+    "address": "Ana María Gallaga #4825, Col. Nueva Santa María, C.P. 44980, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Ana%20Mar%C3%ADa%20Gallaga%20%234825%2C%20Col.%20Nueva%20Santa%20Mar%C3%ADa%2C%20C.P.%2044980%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Ernesto Ochoa Arreola"
+  },
+  {
+    "name": "Guadalajara, «Manantial de Vida» (cuarta)",
+    "city": "Jalisco",
+    "address": "Jade 972, Col. San Marcos, C.P. 44330, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Jade%20972%2C%20Col.%20San%20Marcos%2C%20C.P.%2044330%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Ariel Mosqueda Corona"
+  },
+  {
+    "name": "Guadalajara, «Shalom»",
+    "city": "Jalisco",
+    "address": "Av. Revolución #2269, Col. La loma, C.P. 44800, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Av.%20Revoluci%C3%B3n%20%232269%2C%20Col.%20La%20loma%2C%20C.P.%2044800%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Samuel Cadena Meza"
+  },
+  {
+    "name": "Guadalajara, «Sinaí» (Segunda)",
+    "city": "Jalisco",
+    "address": "Medrano #763, Col. Real, C.P. 44400, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Medrano%20%23763%2C%20Col.%20Real%2C%20C.P.%2044400%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Abinadab Escamilla Flores"
+  },
+  {
+    "name": "Guadalajara, Primera",
+    "city": "Jalisco",
+    "address": "Calzada Independencia #894, C.P. 44340, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Calzada%20Independencia%20%23894%2C%20C.P.%2044340%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Rodrigo Peña Lopez"
+  },
+  {
+    "name": "La Concepción",
+    "city": "Jalisco",
+    "address": "José Aguilera, 47940, La Concepcion, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Jos%C3%A9%20Aguilera%2C%2047940%2C%20La%20Concepcion%2C%20Jalisco",
+    "pastor": "Isela Vazquez"
+  },
+  {
+    "name": "Melaque, «El Mesías»",
+    "city": "Jalisco",
+    "address": "Pedro Moreno #84, Col. Villa Obregon, Melaque, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Pedro%20Moreno%20%2384%2C%20Col.%20Villa%20Obregon%2C%20Melaque%2C%20Jalisco",
+    "pastor": "Jesus Isaac Rodriguez Lopez"
+  },
+  {
+    "name": "Mezcala, «Roca de Salvación»",
+    "city": "Jalisco",
+    "address": "Av. Benito Juárez #162, Col. La Cuesta de Mezcala, Poncitlán, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Av.%20Benito%20Ju%C3%A1rez%20%23162%2C%20Col.%20La%20Cuesta%20de%20Mezcala%2C%20Poncitl%C3%A1n%2C%20Jalisco",
+    "pastor": "Nhasyeli Rodríguez Cruz"
+  },
+  {
+    "name": "Puerto Vallarta, «Bethel»",
+    "city": "Jalisco",
+    "address": "Golondrina #125, Col. Los Sauces, C.P. 48328, Puerto Vallarta, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Golondrina%20%23125%2C%20Col.%20Los%20Sauces%2C%20C.P.%2048328%2C%20Puerto%20Vallarta%2C%20Jalisco",
+    "pastor": "Jose Manuel Zavala Vazquez"
+  },
+  {
+    "name": "San Juan Cosala, «Vida nueva»",
+    "city": "Jalisco",
+    "address": "Del Cardenal nte #155, Col. Raquet club, C.P. 45820, San Juan Cosala, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Del%20Cardenal%20nte%20%23155%2C%20Col.%20Raquet%20club%2C%20C.P.%2045820%2C%20San%20Juan%20Cosala%2C%20Jalisco",
+    "pastor": "Elias Teco Coutiño"
+  },
+  {
+    "name": "Somos uno",
+    "city": "Jalisco",
+    "address": "Diego Aranda y carpintero #1190, Col. La Guadalupana, C.P. 44220, Guadalajara, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Diego%20Aranda%20y%20carpintero%20%231190%2C%20Col.%20La%20Guadalupana%2C%20C.P.%2044220%2C%20Guadalajara%2C%20Jalisco",
+    "pastor": "Ivan Cortés Vázquez"
+  },
+  {
+    "name": "Tlajomulco, «Aposento Alto»",
+    "city": "Jalisco",
+    "address": "Ing. Pedro Guerrero #10, Col. Tlajomulco de Zúñiga, C.P. 45640, Cuexcomatitlán, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Ing.%20Pedro%20Guerrero%20%2310%2C%20Col.%20Tlajomulco%20de%20Z%C3%BA%C3%B1iga%2C%20C.P.%2045640%2C%20Cuexcomatitl%C3%A1n%2C%20Jalisco",
+    "pastor": "Pablo Salazar Gildo"
+  },
+  {
+    "name": "Tonala, «Casa de la misericordia»",
+    "city": "Jalisco",
+    "address": "Prol. Javier Mina #132-A, Col. El Rosario, C.P. 45404, Tonala, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Prol.%20Javier%20Mina%20%23132-A%2C%20Col.%20El%20Rosario%2C%20C.P.%2045404%2C%20Tonala%2C%20Jalisco",
+    "pastor": "Heriberto Ledesma Pimentel"
+  },
+  {
+    "name": "Zapopan, «Getsemaní»",
+    "city": "Jalisco",
+    "address": "Atotonilco #212, Col. Benito Juárez, C.P. 45199, Zapopan, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Atotonilco%20%23212%2C%20Col.%20Benito%20Ju%C3%A1rez%2C%20C.P.%2045199%2C%20Zapopan%2C%20Jalisco",
+    "pastor": "Christian Cardona Perea"
+  },
+  {
+    "name": "Zapopan, «Vida Nueva»",
+    "city": "Jalisco",
+    "address": "Paseo de las caobas #6, Col. Cantera Morda, C.P. 45180, Zapopan, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Paseo%20de%20las%20caobas%20%236%2C%20Col.%20Cantera%20Morda%2C%20C.P.%2045180%2C%20Zapopan%2C%20Jalisco",
+    "pastor": "Salvador Hernandez Macías"
+  },
+  {
+    "name": "Zapopan, Roca de salvación",
+    "city": "Jalisco",
+    "address": "San Miguel #4, Col. El campanario, C.P. 45609, Zapopan, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20San%20Miguel%20%234%2C%20Col.%20El%20campanario%2C%20C.P.%2045609%2C%20Zapopan%2C%20Jalisco",
+    "pastor": "Librado Joel Alcala Radillo"
+  },
+  {
+    "name": "Zapotlanejo, «Emanuel»",
+    "city": "Jalisco",
+    "address": "Vicente Guerrero #52, Col. San Felipe, C.P. 45430, Zapotlanejo, Jalisco",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Vicente%20Guerrero%20%2352%2C%20Col.%20San%20Felipe%2C%20C.P.%2045430%2C%20Zapotlanejo%2C%20Jalisco",
+    "pastor": "Joel Belmonte Quintero"
+  },
+  {
+    "name": "Cañada de Ramírez, «Jesús es el Señor»",
+    "city": "Michoacán",
+    "address": "Domicilio conocido, C.P. 59438, Numarán, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Domicilio%20conocido%2C%20C.P.%2059438%2C%20Numar%C3%A1n%2C%20Michoac%C3%A1n",
+    "pastor": "Rebeca Roman Miranda"
+  },
+  {
+    "name": "El Guayabo, «Camino de Salvación»",
+    "city": "Michoacán",
+    "address": "Domicilio conocido, C.P. 58559, Angamacútiro, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Domicilio%20conocido%2C%20C.P.%2058559%2C%20Angamac%C3%BAtiro%2C%20Michoac%C3%A1n",
+    "pastor": "Andrés Carlos Mendizábal Salgado"
+  },
+  {
+    "name": "La Piedad, «Cristo la Roca»",
+    "city": "Michoacán",
+    "address": "Orquídea #182, Col. Laureles, Ciudad del Sol, C.P. 59389, La Piedad, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Orqu%C3%ADdea%20%23182%2C%20Col.%20Laureles%2C%20Ciudad%20del%20Sol%2C%20C.P.%2059389%2C%20La%20Piedad%2C%20Michoac%C3%A1n",
+    "pastor": "Jose Luis Vazquez Barajas"
+  },
+  {
+    "name": "La Piedad, «El Salvador del Mundo»",
+    "city": "Michoacán",
+    "address": "Jardines de la Piedad #72, Col. Santa Fe, C.P. 59370, La Piedad, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Jardines%20de%20la%20Piedad%20%2372%2C%20Col.%20Santa%20Fe%2C%20C.P.%2059370%2C%20La%20Piedad%2C%20Michoac%C3%A1n",
+    "pastor": "Nohemi Roman Mojica"
+  },
+  {
+    "name": "La Piedad, «Rey de Reyes»",
+    "city": "Michoacán",
+    "address": "Nigromante #14, Col. Fraccionamiento Peña, C.P. 59300, La Piedad, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Nigromante%20%2314%2C%20Col.%20Fraccionamiento%20Pe%C3%B1a%2C%20C.P.%2059300%2C%20La%20Piedad%2C%20Michoac%C3%A1n",
+    "pastor": "Ruth Arteaga Román"
+  },
+  {
+    "name": "Morelia, «Príncipe de Paz»",
+    "city": "Michoacán",
+    "address": "Manuel Muñiz #696, Col. Centro Histórico, C.P. 58000, Morelia, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Manuel%20Mu%C3%B1iz%20%23696%2C%20Col.%20Centro%20Hist%C3%B3rico%2C%20C.P.%2058000%2C%20Morelia%2C%20Michoac%C3%A1n",
+    "pastor": "Mireya Belmonte Vargas"
+  },
+  {
+    "name": "Zamora, «Cristo Viene»",
+    "city": "Michoacán",
+    "address": "Av. El Vergel s/n, Col. Fracc. Guadalupe, C.P. 59636, Zamora, Michoacán",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Av.%20El%20Vergel%20s%2Fn%2C%20Col.%20Fracc.%20Guadalupe%2C%20C.P.%2059636%2C%20Zamora%2C%20Michoac%C3%A1n",
+    "pastor": "Arminda Salas Miranda"
+  },
+  {
+    "name": "El Monteón, «Monte Sinaí»",
+    "city": "Nayarit",
+    "address": "Lázaro Cárdenas #36, C.P. 63724, El Monteon, Nayarit",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20L%C3%A1zaro%20C%C3%A1rdenas%20%2336%2C%20C.P.%2063724%2C%20El%20Monteon%2C%20Nayarit",
+    "pastor": "Uzziel Acevedo Espinoza"
+  },
+  {
+    "name": "Cárdenas, «Emanuel»",
+    "city": "San Luis Potosí",
+    "address": "Aldama #7, Col. Morelos, C.P. 79380, Cardenas, San Luis Potosí",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Aldama%20%237%2C%20Col.%20Morelos%2C%20C.P.%2079380%2C%20Cardenas%2C%20San%20Luis%20Potos%C3%AD",
+    "pastor": "Ma. Guadalupe Hernandez Flores"
+  },
+  {
+    "name": "Cárdenas, «Filadelfia»",
+    "city": "San Luis Potosí",
+    "address": "Héroes 2 de Abril #26, Col. Centro, C.P. 79380, Cardenas, San Luis Potosí",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20H%C3%A9roes%202%20de%20Abril%20%2326%2C%20Col.%20Centro%2C%20C.P.%2079380%2C%20Cardenas%2C%20San%20Luis%20Potos%C3%AD",
+    "pastor": "Maria Rosalba Barragan Izaguirre"
+  },
+  {
+    "name": "San Luis Potosí, «Bethel»",
+    "city": "San Luis Potosí",
+    "address": "Manuel Muro #225, C.P. 78310, San Luis Potosi, San Luis Potosí",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Manuel%20Muro%20%23225%2C%20C.P.%2078310%2C%20San%20Luis%20Potosi%2C%20San%20Luis%20Potos%C3%AD",
+    "pastor": "Isaac Bautista"
+  },
+  {
+    "name": "San Luis Potosí, «Padre Eterno»",
+    "city": "San Luis Potosí",
+    "address": "Hamburgo #177, Col. Jardines de Oriente, C.P. 78390, San Luis Potosi, San Luis Potosí",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Hamburgo%20%23177%2C%20Col.%20Jardines%20de%20Oriente%2C%20C.P.%2078390%2C%20San%20Luis%20Potosi%2C%20San%20Luis%20Potos%C3%AD",
+    "pastor": "Anastacio Sanchez Lopez"
+  },
+  {
+    "name": "Escuinapa",
+    "city": "Sinaloa",
+    "address": "Cuitláuac #10, Col. Francisco I. Madero, C.P. 82420, Escuinapa, Sinaloa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Cuitl%C3%A1uac%20%2310%2C%20Col.%20Francisco%20I.%20Madero%2C%20C.P.%2082420%2C%20Escuinapa%2C%20Sinaloa",
+    "pastor": "Antonio Sanchez de la Rosa"
+  },
+  {
+    "name": "Los Mochis",
+    "city": "Sinaloa",
+    "address": "Lateral 18 entre poste 20 y 29, Comunidad la Arrocera, C.P. 81361, Los Mochis, Sinaloa",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Nazareno%20Lateral%2018%20entre%20poste%2020%20y%2029%2C%20Comunidad%20la%20Arrocera%2C%20C.P.%2081361%2C%20Los%20Mochis%2C%20Sinaloa",
+    "pastor": "Efrén Alvarez Burgoin"
+  }
+]
