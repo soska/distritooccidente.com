@@ -1,0 +1,49 @@
+---
+import Button from '@/components/Button.astro';
+import Hero from '@/components/Hero.astro';
+import Section from '@/components/Section.astro';
+import { oracion40Dias } from '@/data/oracion-40-dias';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const { title, intro, sections, email, subject } = oracion40Dias;
+const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}`;
+---
+
+<BaseLayout title={title} description={intro}>
+  <Hero title={title} subtitle={intro} />
+
+  {
+    sections.map((section, i) => (
+      <Section title={`${i + 1}. ${section.title}`} width="prose" tone={i % 2 === 0 ? 'white' : 'paper'}>
+        <ul class="space-y-5 text-lg leading-relaxed text-pretty">
+          {section.items.map((item) => (
+            <li class="flex gap-4">
+              <span aria-hidden="true" class="mt-3 size-1.5 shrink-0 rounded-full bg-accent-text" />
+              <div class="min-w-0">
+                <p>
+                  {item.label && <strong class="font-bold">{item.label} </strong>}
+                  {item.text}
+                </p>
+                {item.sub && (
+                  <ul class="mt-3 space-y-3 text-base leading-relaxed text-ink/85">
+                    {item.sub.map((s) => (
+                      <li class="flex gap-3">
+                        <span aria-hidden="true" class="mt-2.5 size-1 shrink-0 rounded-full bg-ink/50" />
+                        <span>{s}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+        {i === 1 && (
+          <div class="mt-8">
+            <Button href={mailto}>Enviar correo</Button>
+          </div>
+        )}
+      </Section>
+    ))
+  }
+</BaseLayout>
